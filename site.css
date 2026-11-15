@@ -294,11 +294,3 @@ footer{border-top:1px solid var(--line);padding-block:32px;font-size:14px;color:
 .post-nav a.next{text-align:right;grid-column:2}
 .post-nav a:hover{color:var(--sea)}
 @media (max-width:480px){.prose{font-size:17px}.post-nav{grid-template-columns:1fr}.post-nav a.next{grid-column:1;text-align:left}}
-
-/* homepage welcome banner */
-.welcome-banner{background:var(--sea);color:var(--sea-ink);padding-block:clamp(28px,6vw,56px);text-align:center}
-.welcome-text{font-family:var(--display);font-weight:700;font-size:clamp(34px,7vw,76px);line-height:1.08;letter-spacing:-.02em;text-wrap:balance;margin:0}
-.welcome-text span{color:var(--gold-soft);white-space:nowrap}
-:root[data-theme="dark"] .welcome-text span,:root[data-theme="dusk"] .welcome-text span{color:var(--sea-ink)}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]):not([data-theme="dusk"]) .welcome-text span{color:var(--sea-ink)}}
-@media (max-width:420px){.welcome-text span{white-space:normal}}
